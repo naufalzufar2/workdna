@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FBFBFE;
+  --foreground: #2B2640;
+  --font-display: "Fredoka", sans-serif;
+  --font-body: "Nunito", sans-serif;
+
+  --color-blue: #4F7CFF;
+  --color-yellow: #FFD93D;
+  --color-pink: #FF6B9D;
+  --color-green: #6BCB77;
+  --color-purple: #9B5DE5;
+
+  --color-blue-soft: #EAF0FF;
+  --color-yellow-soft: #FFF8E1;
+  --color-pink-soft: #FFEEF4;
+  --color-green-soft: #EDFBEF;
+  --color-purple-soft: #F4ECFD;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+
+  --color-brand-blue: var(--color-blue);
+  --color-brand-yellow: var(--color-yellow);
+  --color-brand-pink: var(--color-pink);
+  --color-brand-green: var(--color-green);
+  --color-brand-purple: var(--color-purple);
+
+  --color-brand-blue-soft: var(--color-blue-soft);
+  --color-brand-yellow-soft: var(--color-yellow-soft);
+  --color-brand-pink-soft: var(--color-pink-soft);
+  --color-brand-green-soft: var(--color-green-soft);
+  --color-brand-purple-soft: var(--color-purple-soft);
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body), sans-serif;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display), sans-serif;
+}
+
+::selection {
+  background: var(--color-blue);
+  color: white;
+}
+
+/* Soft focus ring for accessibility */
+:focus-visible {
+  outline: 3px solid var(--color-blue);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

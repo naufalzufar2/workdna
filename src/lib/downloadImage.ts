@@ -1,0 +1,13 @@
+import { toPng } from "html-to-image";
+
+export async function downloadNodeAsPng(node: HTMLElement, filename: string) {
+  const dataUrl = await toPng(node, {
+    pixelRatio: 1,
+    cacheBust: true,
+  });
+
+  const link = document.createElement("a");
+  link.download = filename;
+  link.href = dataUrl;
+  link.click();
+}
