@@ -22,7 +22,7 @@ export const WORK_TYPES: Record<string, WorkType> = {
     ],
     aiTips: [
       "Pakai AI buat eksplorasi opsi dulu, bukan cuma buat generate jawaban akhir",
-      "Minta AI jelasin saran-sarannya — jangan asal tempel kode yang nggak kamu paham",
+      "Minta AI jelasin alasan di balik sarannya — jangan langsung pakai hasilnya kalau kamu sendiri belum paham",
       "Biarkan AI mengecek edge case yang biasanya pengen kamu lewatin",
     ],
     idealTeammates: ["strategist", "detective"],
@@ -53,7 +53,7 @@ export const WORK_TYPES: Record<string, WorkType> = {
       "Anggap hasil AI sebagai hipotesis yang perlu diverifikasi, bukan keputusan final",
     ],
     idealTeammates: ["builder", "creator"],
-    funEnding: "Habitat aslimu: satu thread Slack yang isinya 'tunggu, sebenarnya...' 🕵️",
+    funEnding: "Habitat aslimu: satu obrolan kerja yang isinya 'tunggu, sebenarnya...' 🕵️",
   },
   creator: {
     id: "creator",
@@ -80,7 +80,7 @@ export const WORK_TYPES: Record<string, WorkType> = {
       "Biarkan AI menangani eksekusi yang repetitif biar kamu bisa fokus ke ide",
     ],
     idealTeammates: ["collaborator", "detective"],
-    funEnding: "Habitat aslimu: empat belas tab browser dan satu ide bagus. 🎨",
+    funEnding: "Habitat aslimu: empat belas ide di kepala dan satu yang paling bagus. 🎨",
   },
   collaborator: {
     id: "collaborator",
@@ -134,7 +134,7 @@ export const WORK_TYPES: Record<string, WorkType> = {
       "Berpasangan dengan Detektif atau Ahli Strategi biar temuanmu jadi hasil nyata",
     ],
     idealTeammates: ["collaborator", "builder"],
-    funEnding: "Habitat aslimu: 6 tab kebuka, 3 di antaranya tools yang belum pernah orang dengar. 🚀",
+    funEnding: "Habitat aslimu: mencoba cara baru yang bahkan belum sempat dilirik orang lain. 🚀",
   },
   strategist: {
     id: "strategist",

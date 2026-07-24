@@ -5,7 +5,7 @@ export const QUESTIONS: Question[] = [
     id: 1,
     prompt: "Ini hari Senin pagi. Apa yang sebenarnya ada di pikiranmu?",
     options: [
-      { id: "a", label: "Ada bug dari hari Jumat yang perlu aku telusuri sampai tuntas", scores: { detective: 2 } },
+      { id: "a", label: "Ada masalah dari hari Jumat yang belum kelar dan bikin penasaran", scores: { detective: 2 } },
       { id: "b", label: "Cek kabar tim dulu sebelum mulai apa pun", scores: { collaborator: 2 } },
       { id: "c", label: "Ada tools baru yang harus aku coba hari ini nggak ya?", scores: { explorer: 2 } },
       { id: "d", label: "Baca ulang roadmap buat lihat apa yang penting minggu ini", scores: { strategist: 2 } },
@@ -65,7 +65,7 @@ export const QUESTIONS: Question[] = [
     id: 7,
     prompt: "Saat brainstorming, kamu biasanya jadi yang...",
     options: [
-      { id: "a", label: "Bilang “yuk langsung bikin prototipenya aja dan lihat hasilnya”", scores: { builder: 2 } },
+      { id: "a", label: "Bilang “yuk langsung bikin draftnya aja dan lihat hasilnya”", scores: { builder: 2 } },
       { id: "b", label: "Terus lempar ide-ide liar dan nggak terduga", scores: { creator: 2 } },
       { id: "c", label: "Mastiin semua orang didengar suaranya", scores: { collaborator: 2 } },
       { id: "d", label: "Terus ngarahin diskusi balik ke tujuan awal", scores: { strategist: 2 } },
@@ -93,12 +93,12 @@ export const QUESTIONS: Question[] = [
   },
   {
     id: 10,
-    prompt: "Meja (atau desktop) kamu biasanya isinya...",
+    prompt: "Kalau ditanya “kerjaanmu lagi gimana?”, jawaban paling jujur kamu adalah...",
     options: [
-      { id: "a", label: "Prototipe setengah jadi yang kamu bangga-in", scores: { builder: 2 } },
-      { id: "b", label: "Tujuh belas tab kebuka buat nyelidikin satu bug aneh", scores: { detective: 2 } },
-      { id: "c", label: "Dokumen bersama penuh catatan tim", scores: { collaborator: 2 } },
-      { id: "d", label: "Tiga tools yang kamu download minggu ini", scores: { explorer: 2 } },
+      { id: "a", label: "“Lagi beresin sesuatu, tinggal dikit lagi selesai.”", scores: { builder: 2 } },
+      { id: "b", label: "“Masih nyari tahu kenapa satu hal ini bisa jadi masalah.”", scores: { detective: 2 } },
+      { id: "c", label: "“Lagi bantuin tim biar semua tetap on track.”", scores: { collaborator: 2 } },
+      { id: "d", label: "“Lagi nyoba cara baru buat ngerjain ini.”", scores: { explorer: 2 } },
     ],
   },
   {
